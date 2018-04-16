@@ -1,3 +1,3 @@
 Welcome to the SampleCode wiki!
 
-GearTooth (hall effect) Sensor
+[[GearTooth (hall effect) Sensor]]
