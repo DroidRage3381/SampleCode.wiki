@@ -10,4 +10,4 @@ In this application the seat motor is being used to control the wrist joint of a
 
 The challenge is that sensor can only count up regardless of which way the motor is rotating. This requires that the subsystem keep track of the current wrist position across multiple calls to the move command.
 
-*This code also demonstrates using the gamepad D-pad to select the desired preset location. The command is mapped to the when pressed event of a standard button.
+*This code also demonstrates using the gamepad D-pad to select the desired preset location. The command is mapped to the when-pressed event of a standard button.
