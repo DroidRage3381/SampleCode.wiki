@@ -19,7 +19,7 @@ The first video resource I recommend is this [playlist](https://www.youtube.com/
 
 [W3Schools](https://www.w3schools.com/java/default.asp) is a great resource for not just java, its useful both as a learning source and a reference for when you forget something.
 
-both [Sololearn] (https://www.sololearn.com/home) and [Programiz](https://www.programiz.com/java-programming) are good learning locations as well. 
+both [Sololearn](https://www.sololearn.com/home) and [Programiz](https://www.programiz.com/java-programming) are good learning locations as well. 
 
 If your looking for more of a basic principle view I recommend [this](https://info.keylimeinteractive.com/the-four-pillars-of-object-oriented-programming) article by Francisco Banda.
 
