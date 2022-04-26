@@ -8,8 +8,6 @@ the official Wpilib [site](https://docs.wpilib.org/en/stable/) has tons of great
 
 [FRC Programming Done right](https://frc-pdr.readthedocs.io/en/latest/index.html) is also another great site to check out.
 
->if you decide to install the Wpilib vs code software on your personal laptop(I recommend to), remember to skip the driver station software.
-
 A great place for getting answers to questions is [Chief Delphi](https://www.chiefdelphi.com/), think of it like the [Stack Overflow](https://stackoverflow.com/) of robotics
 
 ## Videos
